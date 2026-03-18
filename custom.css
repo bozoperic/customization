@@ -10,3 +10,14 @@
   --bs-body-bg          → boja pozadine stranice
   --bs-body-color       → boja teksta
 */
+:root {
+  --bs-primary: #000000;
+  --bs-primary-rgb: 0, 0, 255;
+
+  --bs-body-font-family: Arial;
+  --bs-border-radius: 10px;
+
+  --bs-body-bg: white;
+  --bs-body-color: rgb(38, 0, 255);
+
+}
