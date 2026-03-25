@@ -10,3 +10,35 @@
   --bs-body-bg          → boja pozadine stranice
   --bs-body-color       → boja teksta
 */
+:root {
+  /* Primarna boja (npr. ljubičasta) */
+  --bs-primary: #6f42c1;
+  --bs-primary-rgb: 111, 66, 193;
+
+  /* Font cijele stranice */
+  --bs-body-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Zaobljenost elemenata */
+  --bs-border-radius: 1rem;
+
+  /* Pozadina stranice */
+  --bs-body-bg: #f8f9fa;
+
+  /* Boja teksta */
+  --bs-body-color: #212529;
+}
+
+/* Malo dodatnog stila (nije obavezno, ali izgleda ljepše) */
+
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.btn {
+  border-radius: var(--bs-border-radius);
+}
+
+footer {
+  font-size: 0.9rem;
+}
