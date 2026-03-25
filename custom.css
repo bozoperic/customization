@@ -10,3 +10,27 @@
   --bs-body-bg          → boja pozadine stranice
   --bs-body-color       → boja teksta
 */
+/* BOJE I FONT */
+:root {
+  --bs-primary: #6c24df;
+  --bs-primary-rgb: 13, 110, 253;
+  --bs-body-font-family: Arial, sans-serif;
+}
+
+/* MALO LJEPŠI GUMBI */
+.btn {
+  border-radius: 30px;
+}
+
+/* CARD HOVER */
+.card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+/* INPUT FOCUS */
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(var(--bs-primary-rgb), .25);
+}
+
+
