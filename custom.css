@@ -10,3 +10,33 @@
   --bs-body-bg          → boja pozadine stranice
   --bs-body-color       → boja teksta
 */
+
+/* GLOBALNE PROMJENE BOOTSTRAPA */
+:root {
+  /* primarna boja (npr. ljubičasta) */
+  --bs-primary: #222699;
+  --bs-primary-rgb: 111, 66, 193;
+
+  /* font stranice */
+  --bs-body-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* zaobljenost */
+  --bs-border-radius: 1rem;
+
+  /* pozadina i tekst */
+  --bs-body-bg: #f8f9fa;
+  --bs-body-color: #0c2743;
+}
+
+/* buttoni */
+.btn {
+  border-radius: 50px;
+}
+.btn-primary {
+  background-color: #0a2ca6;  
+  border-color: #102998;
+}
+.btn-primary:hover {
+  background-color: #613ea4;
+  border-color: #8b66cf;
+}
